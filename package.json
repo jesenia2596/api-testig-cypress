@@ -1,0 +1,12 @@
+{
+    "name": "petstore-cypress",
+    "version": "1.0.0",
+    "description": "Pruebas API PetStore - Devsu",
+    "scripts": {
+      "test": "cypress run",
+      "open": "cypress open"
+    },
+    "devDependencies": {
+      "cypress": "^13.6.0"
+    }
+  }
